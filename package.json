@@ -1,0 +1,12 @@
+{
+  "name": "knight-moves",
+  "version": "1.0.0",
+  "description": "Shortest-path knight moves",
+  "main": "knightMoves.js",
+  "type": "module",
+  "scripts": {
+    "start": "node knightMoves.js"
+  },
+  "author": "",
+  "license": "MIT"
+}
